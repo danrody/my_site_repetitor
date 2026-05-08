@@ -55,12 +55,17 @@ document.querySelector('#app').innerHTML = `
   <main id="top">
     <section class="hero">
       <div class="hero-copy">
+        <p class="hero-name" data-animate="fade-up">Родыгин Даниил</p>
         <p class="eyebrow" data-animate="fade-up">Репетитор по математике для ЕГЭ и старшей школы</p>
         <h1 data-animate="headline">Разберем математику как систему, а не набор шаблонов.</h1>
         <p class="hero-lead" data-animate="fade-up">
           Готовлю к экзаменам через методы решения тем: ученик понимает, почему работает ход,
           и переносит его на новые задачи.
         </p>
+        <div class="identity-ribbon" data-animate="fade-up">
+          <span>ИТМО</span>
+          <strong>студент факультета информационной безопасности</strong>
+        </div>
         <div class="hero-actions" data-animate="fade-up">
           <a class="button primary js-burst" href="${CONTACTS.telegram}">
             <span>Telegram</span>
@@ -75,7 +80,9 @@ document.querySelector('#app').innerHTML = `
           </a>
         </div>
         <div class="proof-strip" data-animate="fade-up">
+          <span><strong>Родыгин Даниил</strong></span>
           <span>ЕГЭ: <strong>97 баллов</strong></span>
+          <span>студент <strong>ИТМО</strong></span>
           <span>первое занятие бесплатно</span>
           <span>онлайн формат</span>
         </div>
@@ -90,6 +97,10 @@ document.querySelector('#app').innerHTML = `
         </div>
         <div class="portrait-shell">
           <img src="${tutorPhoto}" alt="Репетитор по математике" />
+          <div class="name-card">
+            <strong>Даниил</strong>
+            <span>ИТМО · инфобез</span>
+          </div>
           <div class="score-card">
             <strong>97</strong>
             <span>баллов ЕГЭ</span>
